@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\lab5_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|C:\\Users\\Admin\\source\\repos\\lab5_1\\UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|solutionrelative:UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB7F7538-AC91-4DAE-901B-E1B2CEA1BB6F}|lab5_1\\lab5_1.vcxproj|C:\\Users\\Admin\\source\\repos\\lab5_1\\lab5_1\\lab5_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB7F7538-AC91-4DAE-901B-E1B2CEA1BB6F}|lab5_1\\lab5_1.vcxproj|solutionrelative:lab5_1\\lab5_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\lab5_1\\UnitTest\\UnitTest.cpp",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\lab5_1\\UnitTest\\UnitTest.cpp",
+              "RelativeToolTip": "UnitTest\\UnitTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T21:46:52.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab5_1.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\lab5_1\\lab5_1\\lab5_1.cpp",
+              "RelativeDocumentMoniker": "lab5_1\\lab5_1.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\lab5_1\\lab5_1\\lab5_1.cpp",
+              "RelativeToolTip": "lab5_1\\lab5_1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T21:10:06.651Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

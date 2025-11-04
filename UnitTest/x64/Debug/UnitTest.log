@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest.cpp
+C:\Users\Admin\source\repos\lab5_1\UnitTest\UnitTest.cpp(16,9): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/UnitTest.cpp')
+  
+     Creating library C:\Users\Admin\source\repos\lab5_1\x64\Debug\UnitTest.lib and object C:\Users\Admin\source\repos\lab5_1\x64\Debug\UnitTest.exp
+  UnitTest.vcxproj -> C:\Users\Admin\source\repos\lab5_1\x64\Debug\UnitTest.dll
